@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-config 
+  namespace: default 
+data:
+  index.html: |
+    index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Hello Netology</title>
+    </head>
+    <body>
+      <h1>Привет от Anton!</h1>
+    </body>
+    </html>
